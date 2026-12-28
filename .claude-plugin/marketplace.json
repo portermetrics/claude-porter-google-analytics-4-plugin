@@ -22,7 +22,8 @@
         "landing-pages"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-google-analytics-4-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-google-analytics-4-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
