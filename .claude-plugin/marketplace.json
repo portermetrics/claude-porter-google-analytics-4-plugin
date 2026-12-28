@@ -1,0 +1,28 @@
+{
+  "name": "porter-google-analytics-4",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-google-analytics-4",
+      "displayName": "Google Analytics 4 by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Compare Google Analytics 4 (GA4) sessions, key events and conversion rates by source and landing page to find which traffic brings results.",
+      "category": "marketing",
+      "tags": [
+        "ga4",
+        "google-analytics",
+        "google-analytics-4",
+        "web-analytics",
+        "traffic",
+        "landing-pages"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-google-analytics-4-plugin"
+    }
+  ]
+}
