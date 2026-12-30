@@ -10,7 +10,7 @@
       "name": "porter-google-analytics-4",
       "displayName": "Google Analytics 4 by Porter Metrics",
       "source": "./",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "description": "Compare Google Analytics 4 (GA4) sessions, key events and conversion rates by source and landing page to find which traffic brings results.",
       "category": "marketing",
       "tags": [
